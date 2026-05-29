@@ -1,0 +1,63 @@
+/* Hallmark · tokens · theme: Terrain · anchor: espresso-brown-44 + forest-green-140
+ * Generated: 2026-05-28 · v3 palette — amplified chroma, dark canopy nav
+ */
+
+:root {
+  /* ─── Colour — Terrain ───────────────────────────────── */
+  /* Paper and ink are visibly warm amber-brown (hue 80→44).
+   * Canopy = deep forest green for structural chrome (nav, inverted blocks).
+   * Accent = saturated forest green on labels & stat numbers. */
+  --color-paper:     oklch(96%   0.016 80);   /* warm amber cream             */
+  --color-paper-2:   oklch(90%   0.022 75);   /* deep amber cream             */
+  --color-rule:      oklch(79%   0.028 70);   /* amber hairline               */
+  --color-muted:     oklch(55%   0.032 58);   /* warm stone — dates, captions */
+  --color-neutral:   oklch(38%   0.042 50);   /* walnut brown — body copy     */
+  --color-ink:       oklch(19%   0.044 44);   /* espresso brown — headings    */
+  --color-canopy:        oklch(21%   0.065 140);  /* deep forest green — nav         */
+  --color-canopy-rule:   oklch(30%   0.060 140);  /* canopy border                   */
+  --color-on-canopy:     oklch(94%   0.016 80);   /* warm cream text on dark         */
+  --color-on-canopy-dim: oklch(72%   0.035 80);   /* muted warm cream on dark        */
+  --color-accent:        oklch(40%   0.155 140);  /* forest green — labels, nums     */
+  --color-focus:         oklch(46%   0.175 140);  /* focus ring green                */
+
+  /* ─── Typography ─────────────────────────────────────── */
+  --font-display: "Newsreader", ui-serif, Georgia, serif;
+  --font-body:    "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* ─── Text scale (major-third × 1.25) ───────────────── */
+  --text-xs:        0.75rem;
+  --text-sm:        0.875rem;
+  --text-base:      1rem;
+  --text-lg:        1.125rem;
+  --text-xl:        1.25rem;
+  --text-2xl:       1.5rem;
+  --text-3xl:       2rem;
+  --text-4xl:       2.75rem;
+  --text-display-s: 3.5rem;
+  --text-display:   clamp(3.25rem, 4vw + 1.5rem, 5rem);
+
+  /* ─── Spacing (4pt scale) ────────────────────────────── */
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs:  0.5rem;
+  --space-sm:  0.75rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 9rem;
+
+  /* ─── Motion ─────────────────────────────────────────── */
+  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:     cubic-bezier(0.7,  0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro:   120ms;
+  --dur-short:   220ms;
+  --dur-long:    420ms;
+
+  /* ─── Z-index ─────────────────────────────────────────── */
+  --z-nav:    100;
+  --z-above:   10;
+  --z-base:     1;
+}

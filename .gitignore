@@ -1,0 +1,6 @@
+# Internal tooling — not needed in the deployed site
+.hallmark/
+.claude/
+
+# macOS
+.DS_Store
